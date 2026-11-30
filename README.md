@@ -60,7 +60,7 @@ discount = subtotal × 10%
 total    = subtotal − discount
 ```
 
-🧠 The totals are calculated in `src/context/CartProvider.jsx` (in cents, so the decimals always add up).
+ The totals are calculated in `src/context/CartProvider.jsx` 
 
 ---
 
